@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>QuantumTutor settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <main>
+    <h1>QuantumTutor</h1>
+    <p>Choose your learning mode on the PennyLane exercise page.</p>
+    <a id="open" target="_blank" rel="noopener">Open All About Qubits ↗</a>
+    <form>
+      <label for="endpoint">Hint server URL</label>
+      <input id="endpoint" type="url" required autocomplete="off" spellcheck="false">
+      <p id="detail">Use a trusted server. Only enter an endpoint URL here. Configure the API key on the server.</p>
+      <button>Save settings</button>
+    </form>
+    <p id="notice" role="status"></p>
+  </main>
+  <script src="config.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "QuantumTutor Open",
+  "version": "1.0.1",
+  "minimum_chrome_version": "120",
+  "description": "Choose a learning mode and get theory-based hints for PennyLane’s first four All About Qubits exercises.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "QuantumTutor settings",
+    "default_popup": "settings.html"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://pennylane.ai/codebook/*"
+      ],
+      "js": [
+        "config.js",
+        "tutor.js"
+      ],
+      "css": [
+        "layout.css"
+      ]
+    }
+  ]
+}

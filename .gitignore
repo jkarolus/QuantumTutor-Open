@@ -1,0 +1,24 @@
+# Credentials, settings and packages
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*.txt
+*.zip
+*.crx
+*.p12
+dist/
+build/
+*.log
+*.jsonl
+data/
+logs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/

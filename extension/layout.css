@@ -1,0 +1,7 @@
+/* Applied only while the learner has selected the no-panel mode. */
+html[data-qt-no-panel] #topic-theory-container,
+html[data-qt-no-panel] div:has(> #topic-theory-container:only-child),
+html[data-qt-no-panel] [data-qt-theory-control] { display: none !important; }
+html[data-qt-no-panel] div:has(> #topic-codercise-container:only-child) { flex: 1 1 100% !important; width: 100% !important; max-width: none !important; }
+html[data-qt-no-panel] #topic-codercise-container { width: 100% !important; max-width: none !important; }
+qt-hint { display:block; margin: 12px 0; }

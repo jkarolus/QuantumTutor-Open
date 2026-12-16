@@ -1,0 +1,18 @@
+{
+  "I.1.1": {
+    "task": "Normalize a pair of complex amplitudes and return the resulting state as an array.",
+    "theory": "A qubit has two complex amplitudes. Their squared absolute values are the probabilities of measuring zero and one and must sum to one. The Euclidean length is the square root of that sum. Rescaling both entries by the same positive factor preserves their relative phase and direction. A zero vector cannot represent a state. Squaring a complex number directly can produce a complex result, unlike squaring its magnitude."
+  },
+  "I.1.2": {
+    "task": "Compute the inner product of two qubit states, respecting the indicated order of the arguments.",
+    "theory": "An inner product is a scalar. The bra comes from the first state by conjugate transposition. Multiply its entries with corresponding entries of the second state and sum. In NumPy a plain dot product of vectors does not conjugate either argument. Reversing the inputs conjugates the result. A normalized state's inner product with itself is one, even when some amplitudes are imaginary. Orthogonal vectors have zero overlap."
+  },
+  "I.1.3": {
+    "task": "Draw the requested number of computational-basis measurement outcomes for a given qubit state.",
+    "theory": "A measurement of a qubit yields one binary outcome, not the state vector. Use the squared magnitude of each amplitude for the corresponding outcome probability. Independent trials assume fresh copies of the input state. A sample is a sequence of outcomes and may differ between runs. NumPy's random sampling functions distinguish the population, the number of draws, and the probabilities assigned to the outcomes."
+  },
+  "I.1.4": {
+    "task": "Calculate the state obtained by applying the given one-qubit operation to the input state.",
+    "theory": "A single-qubit gate is a two-by-two unitary matrix acting on the column vector of amplitudes. Each output amplitude combines an entire row of the matrix with the input vector. Matrix multiplication and elementwise multiplication differ for NumPy arrays. The order of the operands matters. A unitary operation preserves the norm of the state. Check the output shape and what the operation does to each basis vector."
+  }
+}
